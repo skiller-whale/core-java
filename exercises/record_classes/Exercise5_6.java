@@ -38,7 +38,7 @@ DATACLASSES: Exercise 6
 
 */
 
-public class Exercise5 {
+public class Exercise5_6 {
     public static void main(String[] args) {
         HtmlNode htmlTree = new HtmlNode("html", "", new ArrayList<>(Arrays.asList(
             new HtmlNode("head", "", List.of(
