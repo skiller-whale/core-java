@@ -24,7 +24,7 @@ ALLOWED_NODE_NAMES = List.of(
 
 If you run this file now you will see a `<whale>` tag.
 
-1) Add validation logic to `HtmlNode`. You should throw the following on failure:      
+1) Add validation logic to `HtmlNode`. You should throw the following on failure:
 
     throw new IllegalArgumentException("Tag '" + tag + "' not allowed!");
 
@@ -51,14 +51,12 @@ public class Exercise5_6 {
                 ), List.of()),
                 new HtmlNode("button", "test button", List.of(
                     new HtmlKeyAttribute("disabled")
-                ), List.of())
+                ), List.of()),
+                new HtmlNode("whale", "hello there", List.of())
             ))
         )));
 
-        // [Part 2] uncomment this after making `HtmlNode` frozen
-        htmlTree.children().add(new HtmlNode("whale", "hello there", List.of()));
-        
-        String renderedHtml = htmlTree.render();
+        String renderedHtml = HtmlUtils.renderHtmlNode(htmlTree);
         System.out.println(renderedHtml);
 
         try {

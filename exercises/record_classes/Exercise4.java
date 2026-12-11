@@ -18,7 +18,7 @@ DATACLASSES: Exercise 4
     * Make sure you make all lists immutable.
     * Run the code and make sure it renders correctly.
 
-2) Uncomment the code in this file that tries to add an attribute to `htmlTree`.
+2) Uncomment the code in this file that tries to add a child node to `htmlTree`.
     * It shouldn't work!
 
 3) Move the `render` function to `HtmlUtils.renderHtmlNode`.
@@ -46,7 +46,7 @@ public class Exercise4 {
 
         // [Part 2] uncomment this after making `HtmlNode.children` immutable.
         // htmlTree.children().add(new HtmlNode("whale", "hello there", List.of()));
-        
+
         String renderedHtml = htmlTree.render();
         System.out.println(renderedHtml);
 
