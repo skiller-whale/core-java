@@ -21,8 +21,8 @@ Instead of using `HtmlUtils.renderHtmlAttribute`, you can override
 2) Is this better or worse than a separate render function and why?
     * Discuss this with your coach.
 
-3) Add a default constructor for `HtmlAttribute` with no key and value
-    equal to an empty string.
+3) Add an overloaded constructor for `HtmlAttribute` that takes a key
+    and sets value to be an empty string.
     * Once done, update the code here to reflect that.
 
 */
